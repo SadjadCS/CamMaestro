@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Take the podium. Conduct a living, animated orchestra with your hands and your webcam. Your tempo, your expression, your concert.">
+  <title>CamMaestro — Your hands. Their music.</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="i-baton" viewBox="0 0 24 24"><path d="m5 19 14-14M4 12a8 8 0 0 1 12-8M10 21a9 9 0 0 0 11-11"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="m16 10 5-3v10l-5-3"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="m11 4-6 5H2v6h3l6 5ZM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="i-muted" viewBox="0 0 24 24"><path d="m11 4-6 5H2v6h3l6 5ZM17 9l5 6m0-6-5 6"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 12V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v7c0 5-3 7-7 7-3 0-5-2-7-5l-3-5c-1-2 1-3 2-2l3 3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v.2"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-mouse" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="6"/><path d="M12 6v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6ZM8 12l3 3 5-6"/></symbol>
+    <symbol id="i-tempo" viewBox="0 0 24 24"><path d="m8 3-5 18h18L16 3ZM12 16l6-10M9 3h6"/><circle cx="12" cy="16" r="1"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 17V5l12-2v12M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="3"/><ellipse cx="18" cy="16" rx="3" ry="3"/></symbol>
+  </defs></svg>
+
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="CamMaestro home"><span class="brand-mark"><svg class="icon"><use href="#i-baton"/></svg></span><span>Cam<span class="brand-light">Maestro</span><span class="brand-dot">.</span></span></a>
+    <div class="header-caption">A little movement. A whole orchestra.</div>
+    <div class="header-actions"><button class="text-button" id="guide-button"><svg class="icon"><use href="#i-info"/></svg>How to conduct</button><span class="header-divider"></span><button class="icon-button" id="mute-button" aria-label="Mute sound" aria-pressed="false"><svg class="icon"><use href="#i-volume"/></svg></button></div>
+  </header>
+
+  <main>
+    <section class="intro" aria-label="Your concert">
+      <div><div class="eyebrow"><span class="small-line"></span> THE STAGE IS YOURS</div><h1>Take the <em>podium.</em></h1><p>Move your hands. Find your rhythm. Bring the orchestra to life.</p></div>
+      <div class="score-picker"><label for="score-select">ON THE MUSIC STAND</label><div class="select-wrap"><svg class="icon"><use href="#i-note"/></svg><select id="score-select"><optgroup label="Create"><option value="live" selected>Your own music · Composed live</option></optgroup><optgroup label="Conduct a classic"><option value="joy">Ode to Joy · Beethoven</option><option value="canon">Canon in D · Pachelbel</option><option value="waltz">Midnight Waltz · Original</option><option value="twinkle">Twinkle, Twinkle, Little Star · Traditional</option><option value="minuet">Minuet in G · Petzold</option><option value="lullaby">Lullaby · Brahms</option><option value="greensleeves">Greensleeves · Traditional</option><option value="largo">Largo, New World Symphony · Dvořák</option><option value="cancan">Can-Can · Offenbach</option></optgroup></select><svg class="icon chevron"><use href="#i-chevron"/></svg></div></div>
+    </section>
+
+    <div class="studio-grid">
+      <section class="orchestra-column" aria-label="Orchestra and instruments">
+        <div class="stage-card" id="stage-card">
+          <div class="stage-topline"><span class="hall-label"><span class="live-light" id="live-light"></span> THE LITTLE GRAND HALL</span><span class="stage-tools"><button class="trace-button" id="trace-button" aria-pressed="true"><svg class="icon"><use href="#i-hand"/></svg><span>Hand trace</span></button><button class="stage-expand icon-button" id="fullscreen-button" aria-label="Expand the concert hall"><svg class="icon"><use href="#i-expand"/></svg></button></span></div>
+          <div class="stage-scene" id="stage-scene" tabindex="0" aria-label="Animated orchestra. In mouse mode, move up for louder music and sweep down to play each beat."></div>
+          <div class="stage-caption"><span><span class="caption-dot"></span>18 musicians, one imagination</span><span class="stage-state" id="stage-state">Waiting for your cue</span></div>
+          <div class="transport">
+            <button class="play-button" id="play-button" aria-label="Start the orchestra"><svg class="icon"><use href="#i-play"/></svg></button>
+            <button class="restart-button icon-button" id="restart-button" aria-label="Restart the piece"><svg class="icon"><use href="#i-reset"/></svg></button>
+            <div class="transport-piece"><strong id="piece-name">Your own music</strong><span id="piece-detail">Composed live by you · D major</span></div>
+            <div class="beat-display" aria-label="Beat indicator"><div class="beat-dots" id="beat-dots"><i></i><i></i><i></i><i></i></div><span id="measure-label">BAR 01 / 16</span></div>
+          </div>
+          <div class="score-progress"><div id="score-progress-fill"></div></div>
+        </div>
+
+        <div class="section-heading"><h2>Your ensemble <span>6 sections</span></h2><span class="section-hint">Click a section to mute</span></div>
+        <div class="ensemble-grid" id="ensemble-grid" aria-label="Orchestra section mixer"></div>
+
+        <div class="invitation"><span class="invitation-icon"><svg class="icon"><use href="#i-spark"/></svg></span><p>No baton. No lessons. Just you and a little <em>bravissimo.</em></p><span class="invitation-rule"></span></div>
+      </section>
+
+      <aside class="podium-panel" aria-label="Conducting controls">
+        <div class="panel-heading"><h2>Your podium</h2><span class="camera-status" id="camera-status">Camera off</span></div>
+        <div class="camera-preview" id="camera-preview">
+          <video id="webcam" autoplay playsinline muted aria-label="Your mirrored camera preview"></video>
+          <canvas id="hand-overlay" aria-hidden="true"></canvas>
+          <div class="camera-placeholder" id="camera-placeholder"><div class="hand-orbit"><svg class="icon"><use href="#i-hand"/></svg><span class="orbit-spark">✧</span></div><strong>A wave is all it takes.</strong><span>Your hands belong on this stage.</span></div>
+          <span class="viewfinder top-left"></span><span class="viewfinder top-right"></span><span class="viewfinder bottom-left"></span><span class="viewfinder bottom-right"></span>
+          <div class="tracking-label" id="tracking-label" hidden><span></span><span id="tracking-text">Looking for your hands…</span></div>
+          <span class="camera-mode-label" id="camera-mode-label">WEBCAM PREVIEW</span>
+        </div>
+        <div class="style-switch" role="group" aria-label="How you play"><button id="style-easy" aria-pressed="true"><strong>Easy</strong><span>Just move; it always sounds good</span></button><button id="style-conductor" aria-pressed="false"><strong>Conductor</strong><span>Lead every beat yourself</span></button></div>
+        <button class="primary-button" id="camera-button"><svg class="icon"><use href="#i-camera"/></svg><span>Enable camera & conduct</span></button>
+        <button class="demo-button" id="demo-button"><svg class="icon"><use href="#i-mouse"/></svg><span>Or try with your mouse</span></button>
+        <p class="privacy-note"><svg class="icon"><use href="#i-shield"/></svg>Camera stays on your device. Always.</p>
+        <div id="session-message" class="session-message" role="status" hidden></div>
+
+        <div class="control-divider"></div>
+        <div class="readouts"><div><label for="tempo-slider">TEMPO</label><div class="number-readout"><output id="tempo-value" for="tempo-slider">108</output><span>BPM</span></div><span class="readout-word" id="tempo-word">Moderato</span></div><div><label for="dynamics-slider">EXPRESSION</label><div class="dynamics-readout"><output id="dynamics-value" for="dynamics-slider">mf</output><span id="dynamics-word">Warm & full</span><span class="articulation-word" id="articulation-word" aria-live="polite"></span></div><div class="expression-bars" id="expression-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+        <div class="slider-row"><svg class="icon"><use href="#i-tempo"/></svg><input id="tempo-slider" type="range" min="40" max="200" value="108" step="1" aria-label="Tempo in beats per minute"><span>tempo</span></div>
+        <div class="slider-row"><svg class="icon"><use href="#i-volume"/></svg><input id="dynamics-slider" type="range" min="15" max="100" value="65" step="1" aria-label="Musical expression"><span>feeling</span></div>
+
+        <div class="gesture-guide easy-guide"><div class="guide-title">THREE THINGS TO TRY</div><div class="gesture-row live-only"><span class="gesture-glyph">♪</span><div><strong>Raise and lower a hand</strong><span>The tune follows it up and down</span></div></div><div class="gesture-row"><span class="gesture-glyph volume-glyph">↟</span><div><strong>Move more</strong><span>Wide, lively movement makes it grand</span></div></div><div class="gesture-row"><span class="gesture-glyph">≈</span><div><strong>Slow down and rest</strong><span>Calm hands make it soft and still</span></div></div></div><div class="gesture-guide conductor-guide"><div class="guide-title">YOUR GESTURES</div><div class="gesture-row"><span class="gesture-glyph tempo-glyph">⌁</span><div><strong>Lead every beat</strong><span>Sweep your right hand down; they wait for you</span></div></div><div class="gesture-row"><span class="gesture-glyph volume-glyph">↟</span><div><strong>Make it swell</strong><span class="classic-only">Beat bigger, or raise your left hand</span><span class="live-only">Beat bigger to play louder</span></div></div><div class="gesture-row live-only"><span class="gesture-glyph">♪</span><div><strong>Shape the melody</strong><span>Raise your left hand and the tune climbs</span></div></div><div class="gesture-row"><span class="gesture-glyph">↗</span><div><strong>Cue a section</strong><span class="classic-only">Point your left index finger at them</span><span class="live-only">Point at them and they take the tune</span></div></div><div class="gesture-row live-only"><span class="gesture-glyph">◐</span><div><strong>Change the mood</strong><span>Hold a left fist for a minor key</span></div></div><div class="gesture-row"><span class="gesture-glyph">≈</span><div><strong>Smooth or sharp</strong><span>Flow for legato, flick and stop for staccato</span></div></div><div class="gesture-row"><span class="gesture-glyph">𝄐</span><div><strong>Hold a note</strong><span>Stop with your right hand up; close it to cut off</span></div></div><div class="gesture-row"><span class="gesture-glyph">◦</span><div><strong>Quieter, you</strong><span>Pinch your left thumb and finger at a section</span></div></div><div class="gesture-row"><span class="gesture-glyph"><svg class="icon"><use href="#i-hand"/></svg></span><div><strong>Take a breath</strong><span>Close your right fist to pause</span></div></div></div>
+      </aside>
+    </div>
+    <footer><span>Made for the joy of making music.</span><span class="keyboard-hints"><kbd>space</kbd> play / pause <span>·</span><kbd>M</kbd> sound</span><span class="footer-signature">Your hands. Their music.</span></footer>
+  </main>
+
+  <dialog id="guide-dialog" aria-labelledby="guide-title"><button class="dialog-close icon-button" id="close-guide" aria-label="Close conducting guide"><svg class="icon"><use href="#i-close"/></svg></button><span class="dialog-mark"><svg class="icon"><use href="#i-baton"/></svg></span><div class="eyebrow">A QUICK REHEARSAL</div><h2 id="guide-title">Every great concert<br>starts with a wave.</h2><p>Sit or stand an arm’s length from your camera, with your hands and upper body in view. A little light helps.</p><div class="guide-steps"><div><span>♪</span><p><strong>Easy style: just move.</strong>The orchestra keeps time by itself and always stays in key. Show your hands and it starts. Raise a hand and the tune climbs; lower it and it sinks. Move more and the orchestra grows; let your hands rest and it settles. The steps below are for <em>Conductor</em> style, where you lead every beat.</p></div><div><span>01</span><p><strong>Give them a beat.</strong>Enable the camera and open your right hand. Each downward sweep plays the next beat, so the orchestra moves only when you do. Speed up or slow down and it follows; stop, and it holds after one more beat.</p></div><div><span>02</span><p><strong>Shape the feeling.</strong>Bigger beats play louder and smaller beats play softer, and soft passages thin out the brass and timpani. In the classic pieces you can also lift your left hand to build the volume and lower it for a softer passage.</p></div><div><span>03</span><p><strong>Make your own music.</strong>With <em>Your own music</em> on the stand, nothing is written in advance: the orchestra composes as you conduct. Raise your left hand and the tune climbs; lower it and it sinks. Hold a left fist for a darker, minor key. The louder you conduct, the fuller the orchestra.</p></div><div><span>04</span><p><strong>Cue a section.</strong>Point your left index finger toward a section: left to right across the stage, higher for the back rows. That section steps forward while you point, and in your own music it takes the tune.</p></div><div><span>05</span><p><strong>Smooth or sharp.</strong>Move your right hand in one flowing line and the notes join up (legato). Flick each beat and stop between them, and the notes turn short and crisp (staccato). The lift before your very first downbeat sets the starting tempo, and in slow music a small extra stroke between beats broadens the beat instead of adding one.</p></div><div><span>06</span><p><strong>Hold and cut off.</strong>After a beat, keep your open right hand up and still: the orchestra holds that note (a fermata) for as long as you do. Close your hand to cut the sound off, or give the next downbeat to move on.</p></div><div><span>07</span><p><strong>Balance the sections.</strong>Pinch your left thumb and index finger together toward a section and it plays softer. Point at it to bring it back.</p></div><div><span>08</span><p><strong>Let the silence in.</strong>Hold a closed right fist for a moment to pause. Open it and give a downbeat to resume. The orchestra also pauses if your hands leave the frame.</p></div></div><div class="mouse-tip"><svg class="icon"><use href="#i-mouse"/></svg><p><strong>Just exploring?</strong>Choose mouse mode, then move over the orchestra. Each downstroke plays the next beat; height controls expression. Press and hold to hold a note, and let go to cut it off. Sliders and keyboard work in either mode.</p></div><button class="primary-button" id="guide-done">I’m ready for my debut</button><p class="dialog-footnote">Headphones recommended. No camera recordings, uploads, or account setup.</p></dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <noscript><div class="noscript">CamMaestro needs JavaScript to bring the orchestra to life. Please enable JavaScript in your browser.</div></noscript>
+</body>
+</html>
