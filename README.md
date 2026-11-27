@@ -18,7 +18,7 @@ Open **http://localhost:5173** in a recent desktop Chrome, Edge, or Safari brows
 
 A switch above the camera button chooses the style, and the choice is remembered.
 
-- **Easy** (the default): the orchestra keeps time by itself and always stays in key. It starts as soon as the camera is ready. Raise a hand and the tune climbs; lower it and it sinks (in *Your own music*). The more you move, the bigger and fuller it sounds; let your hands rest and it settles to a soft but clearly audible level. Nothing has to be timed. Mouse and touch work the same way.
+- **Easy** (the default): the orchestra keeps time by itself and always stays in key. It starts as soon as the camera is ready. Raise a hand and the tune climbs; lower it and it sinks (in *Your own music*), and each new note your hand reaches sounds at once rather than on the next beat. The more you move, the bigger and fuller it sounds; let your hands rest and it settles to a soft but clearly audible level. Nothing has to be timed. Mouse and touch work the same way.
 - **Conductor:** you lead every beat yourself, with the gestures below.
 
 ## Conducting
@@ -41,6 +41,7 @@ These gestures apply in **Conductor** style.
 - **Mouse or touch:** move over the stage. Each downstroke plays the next beat; height changes expression and, in *Your own music*, lifts the tune. Press and hold the mouse button for a fermata; let go to cut off.
 - **Play button:** without camera or mouse mode, the orchestra plays on its own at the slider tempo.
 - **Sliders:** change tempo and expression directly. Click a section to mute or unmute it.
+- **Tracking speed:** the label on the camera preview shows how many camera frames per second are being tracked. Below about 20, add light: a dim room makes the camera slow, and everything lags with it.
 - **Hand trace:** the button at the top of the stage shows or hides the glowing path your hands (or the mouse) draw across the orchestra.
 - **Keyboard:** Space plays/pauses and M mutes sound when focus is outside a control.
 
